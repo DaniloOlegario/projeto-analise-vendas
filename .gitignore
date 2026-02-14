@@ -1,0 +1,13 @@
+# Python - Arquivos temporários
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais (Onde ficam os milhares de arquivos que dão erro)
+venv/
+.venv/
+env/
+venv.bak/
+
+# Dados (Opcional: se seus CSVs forem muito grandes, você pode ignorá-los)
+# data/raw/*.csv
